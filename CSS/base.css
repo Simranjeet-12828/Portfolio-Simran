@@ -1,0 +1,56 @@
+:root {
+  /* Light mode */
+  --bg-light: #f6f7fb;
+  --text-light: #1d1e20;
+
+  /* Dark mode */
+  --bg-dark: #0f1115;
+  --text-dark: #e6e7eb;
+
+  /* Accent (used sparingly) */
+  --accent: #ffd400;
+
+  /* Motion */
+  --ease: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: var(--bg-light);
+  color: var(--text-light);
+  transition: background 0.4s var(--ease), color 0.4s var(--ease);
+}
+
+.gateway {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 0 10vw;
+}
+
+.intro {
+  font-size: 1.6rem;
+  max-width: 600px;
+  margin-bottom: 48px;
+}
+
+.actions {
+  display: flex;
+  gap: 24px;
+}
+
+button {
+  background: transparent;
+  border: 1px solid currentColor;
+  padding: 12px 24px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: transform 0.2s var(--ease), color 0.2s var(--ease);
+}
+
+button:hover {
+  color: var(--accent);
+  transform: scale(1.05);
+}
